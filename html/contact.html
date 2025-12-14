@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Luna Strings to inquire about our handcrafted ukuleles, schedule a studio visit, or learn about instrument care.">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/logo.png" type="image/x-icon">
+    <title>Luna Strings | Contact & Inquiries</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="kanji">月の弦</span>
+                    <span class="logo-subtext">Luna Strings</span>
+                </div>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <div class="mobile-menu-header">
+                    <div class="mobile-logo">
+                        <span class="kanji">月の弦</span>
+                    </div>
+                    <button class="menu-close" id="menuClose" aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="nav-link-container">
+                    <a href="../index.html" class="nav-link">
+                        <span>Home</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                    <a href="products.html" class="nav-link">
+                        <span>Products</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                    <a href="about.html" class="nav-link">
+                        <span>About</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                    <a href="contact.html" class="nav-link active">
+                        <span>Contact</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                </div>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+            
+            <div class="menu-overlay" id="menuOverlay"></div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Begin Your Musical Journey</h1>
+                    <div class="japanese-subtitle">
+                        <span class="kanji">響きを始める</span>
+                        <span class="translation">Start the Resonance</span>
+                    </div>
+                    <p class="hero-description">Whether you're inquiring about a custom instrument, scheduling a studio visit, or seeking guidance on instrument care—our artisans are here to guide your journey.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">48h</span>
+                            <span class="stat-label">Response Time</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1-on-1</span>
+                            <span class="stat-label">Consultations</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Care Support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="../img/premium.png" alt="Luna Strings artisan assisting a customer with ukulele selection" class="hero-img" loading="lazy">
+                    </div>
+                    <div class="seal-mark">
+                        <span>お問合せ</span>
+                        <span class="seal-sub">Inquiries</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="main-contact">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Send Your Inquiry</h2>
+                        <div class="section-subtitle">
+                            <span class="kanji">お問い合わせフォーム</span>
+                            <span class="translation">Inquiry Form</span>
+                        </div>
+                        <p class="section-description">Complete the form below, and our master artisans will personally respond within 48 hours.</p>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">
+                                    <i class="fas fa-user"></i>
+                                    <span>Full Name</span>
+                                </label>
+                                <input type="text" id="name" name="name" class="form-input" required placeholder="Enter your full name">
+                                <div class="form-error" id="nameError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email Address</span>
+                                </label>
+                                <input type="email" id="email" name="email" class="form-input" required placeholder="your.email@example.com">
+                                <div class="form-error" id="emailError"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">
+                                <i class="fas fa-tag"></i>
+                                <span>Inquiry Type</span>
+                            </label>
+                            <select id="subject" name="subject" class="form-select" required>
+                                <option value="">Select inquiry type</option>
+                                <option value="instrument-inquiry">Instrument Inquiry</option>
+                                <option value="custom-order">Custom Order</option>
+                                <option value="studio-visit">Studio Visit Request</option>
+                                <option value="instrument-care">Instrument Care & Maintenance</option>
+                                <option value="collaboration">Collaboration & Wholesale</option>
+                                <option value="other">Other Questions</option>
+                            </select>
+                            <div class="form-error" id="subjectError"></div>
+                        </div>
+                        
+                        <div class="form-group" id="productSelection" style="display: none;">
+                            <label for="product" class="form-label">
+                                <i class="fas fa-music"></i>
+                                <span>Select Instrument (Optional)</span>
+                            </label>
+                            <select id="product" name="product" class="form-select">
+                                <option value="">Choose an instrument</option>
+                                <option value="sakura-soprano">Sakura Soprano</option>
+                                <option value="bamboo-concert">Bamboo Concert</option>
+                                <option value="moonlight-tenor">Moonlight Tenor</option>
+                                <option value="sakura-concert">Sakura Concert</option>
+                                <option value="bamboo-tenor">Bamboo Tenor</option>
+                                <option value="custom">Custom Instrument</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">
+                                <i class="fas fa-comment-alt"></i>
+                                <span>Your Message</span>
+                            </label>
+                            <textarea id="message" name="message" class="form-textarea" rows="6" required placeholder="Please share details about your inquiry, including any specific requirements or questions..."></textarea>
+                            <div class="form-counter">
+                                <span id="charCount">0</span>
+                                <span>/ 1000 characters</span>
+                            </div>
+                            <div class="form-error" id="messageError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-checkbox">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkmark"></span>
+                                <span>Receive our seasonal newsletter with crafting insights and exclusive previews</span>
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-checkbox">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span class="checkmark"></span>
+                                <span>I agree to the <a href="#" class="form-link">privacy policy</a> and understand that Luna Strings may contact me regarding my inquiry</span>
+                            </label>
+                            <div class="form-error" id="termsError"></div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary" id="submitBtn">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Send Inquiry</span>
+                            </button>
+                            <button type="reset" class="btn btn-outline">
+                                <i class="fas fa-redo"></i>
+                                <span>Clear Form</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Kyoto Studios</h3>
+                                <p>Gion District, Kyoto, Japan</p>
+                                <div class="info-details">
+                                    <div class="info-detail">
+                                        <i class="fas fa-subway"></i>
+                                        <span>5 min from Gion-Shijo Station</span>
+                                    </div>
+                                    <div class="info-detail">
+                                        <i class="fas fa-clock"></i>
+                                        <span>By appointment only</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="info-link" id="directionsLink">
+                                    <i class="fas fa-directions"></i>
+                                    <span>Get Directions</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email Us</h3>
+                                <p>Direct contact with our artisans</p>
+                                <div class="info-details">
+                                    <div class="info-detail">
+                                        <i class="fas fa-inbox"></i>
+                                        <span>harmony@lunastrings.com</span>
+                                    </div>
+                                    <div class="info-detail">
+                                        <i class="fas fa-reply"></i>
+                                        <span>Response within 48 hours</span>
+                                    </div>
+                                </div>
+                                <a href="mailto:harmony@lunastrings.com" class="info-link">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span>Send Email</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Call Us</h3>
+                                <p>For urgent inquiries</p>
+                                <div class="info-details">
+                                    <div class="info-detail">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+81 75-XXX-XXXX</span>
+                                    </div>
+                                    <div class="info-detail">
+                                        <i class="fas fa-clock"></i>
+                                        <span>Mon-Fri, 9:00-17:00 JST</span>
+                                    </div>
+                                </div>
+                                <a href="tel:+8175XXXXXXX" class="info-link">
+                                    <i class="fas fa-phone"></i>
+                                    <span>Call Now</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Section -->
+                    <div class="faq-section">
+                        <div class="section-header">
+                            <h3 class="section-title">Frequent Inquiries</h3>
+                            <div class="section-subtitle">
+                                <span class="kanji">よくある質問</span>
+                                <span class="translation">Common Questions</span>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-list">
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span>How long does crafting take?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Each instrument requires 4-6 weeks of careful crafting. Custom orders may take additional time depending on complexity and materials.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span>Do you offer international shipping?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Yes, we ship worldwide with insurance. Free shipping within Japan. International shipping costs vary by destination.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span>Can I visit your Kyoto studio?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Studio visits are available by appointment only. Please schedule at least one week in advance through our contact form.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    <span>What's your warranty policy?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Lifetime guarantee on craftsmanship. 30-day satisfaction guarantee. Full details in our warranty documentation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instrument Care Section -->
+    <section class="care-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Instrument Care Guidance</h2>
+                <div class="section-subtitle">
+                    <span class="kanji">楽器のお手入れ</span>
+                    <span class="translation">Care & Maintenance</span>
+                </div>
+                <p class="section-description">Proper care ensures your Luna Strings ukulele maintains its beauty and sound for generations.</p>
+            </div>
+            
+            <div class="care-grid">
+                <div class="care-card">
+                    <div class="care-icon">
+                        <i class="fas fa-temperature-low"></i>
+                    </div>
+                    <h3>Humidity Control</h3>
+                    <p>Maintain 45-55% humidity. Use a humidifier in dry climates and silica gel in humid environments.</p>
+                    <ul class="care-tips">
+                        <li>Store in hard case when not in use</li>
+                        <li>Never leave in direct sunlight</li>
+                        <li>Avoid rapid temperature changes</li>
+                    </ul>
+                </div>
+                
+                <div class="care-card">
+                    <div class="care-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Cleaning & Polishing</h3>
+                    <p>Use only microfiber cloths and specialized instrument polish. Never use household cleaners.</p>
+                    <ul class="care-tips">
+                        <li>Polish once a month with our kit</li>
+                        <li>Wipe after each use</li>
+                        <li>Clean fretboard every string change</li>
+                    </ul>
+                </div>
+                
+                <div class="care-card">
+                    <div class="care-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Professional Maintenance</h3>
+                    <p>Schedule professional setup annually. String changes recommended every 3-6 months depending on use.</p>
+                    <ul class="care-tips">
+                        <li>Annual professional inspection</li>
+                        <li>Use only recommended strings</li>
+                        <li>Contact us for major adjustments</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="care-cta">
+                <p>Need specific care advice for your instrument? Include your instrument's serial number in your inquiry for personalized guidance.</p>
+                <a href="#contactForm" class="btn btn-outline">
+                    <i class="fas fa-question-circle"></i>
+                    <span>Ask Care Questions</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Studio Visit Section -->
+    <section class="visit-section">
+        <div class="container">
+            <div class="visit-content">
+                <div class="visit-text">
+                    <div class="section-header">
+                        <h2 class="section-title">Experience Our Craftsmanship</h2>
+                        <div class="section-subtitle">
+                            <span class="kanji">工房見学</span>
+                            <span class="translation">Studio Visit</span>
+                        </div>
+                    </div>
+                    
+                    <div class="visit-description">
+                        <p>Visit our Kyoto studios to witness traditional Japanese craftsmanship firsthand. Meet our artisans, explore our workshops, and experience the journey of your instrument from raw materials to finished masterpiece.</p>
+                        
+                        <div class="visit-features">
+                            <div class="visit-feature">
+                                <i class="fas fa-hands"></i>
+                                <div class="feature-text">
+                                    <h4>Hands-On Experience</h4>
+                                    <p>Try traditional woodworking tools under artisan guidance</p>
+                                </div>
+                            </div>
+                            
+                            <div class="visit-feature">
+                                <i class="fas fa-music"></i>
+                                <div class="feature-text">
+                                    <h4>Sound Testing</h4>
+                                    <p>Play-test multiple instruments in our acoustic room</p>
+                                </div>
+                            </div>
+                            
+                            <div class="visit-feature">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div class="feature-text">
+                                    <h4>Flexible Scheduling</h4>
+                                    <p>Weekday and weekend appointments available</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="visit-schedule">
+                    <div class="schedule-card">
+                        <h3>Schedule Your Visit</h3>
+                        <div class="schedule-details">
+                            <div class="schedule-item">
+                                <i class="fas fa-clock"></i>
+                                <div class="schedule-text">
+                                    <h4>Duration</h4>
+                                    <p>90-minute guided tour</p>
+                                </div>
+                            </div>
+                            
+                            <div class="schedule-item">
+                                <i class="fas fa-users"></i>
+                                <div class="schedule-text">
+                                    <h4>Group Size</h4>
+                                    <p>Up to 4 guests per session</p>
+                                </div>
+                            </div>
+                            
+                            <div class="schedule-item">
+                                <i class="fas fa-yen-sign"></i>
+                                <div class="schedule-text">
+                                    <h4>Cost</h4>
+                                    <p>Free with instrument inquiry</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-notes">
+                            <p><i class="fas fa-info-circle"></i> Please schedule at least one week in advance</p>
+                            <p><i class="fas fa-language"></i> Tours available in Japanese and English</p>
+                        </div>
+                        
+                        <button class="btn btn-primary" id="scheduleVisitBtn">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Schedule Studio Visit</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <div class="footer-logo-text">
+                            <span class="kanji-footer">月の弦</span>
+                            <span class="footer-logo-sub">Luna Strings</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">Japanese-inspired handcrafted ukuleles, blending tradition with musical excellence.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Collections</h3>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Instruments</a></li>
+                        <li><a href="products.html#sakura">Sakura Series</a></li>
+                        <li><a href="products.html#bamboo">Bamboo Series</a></li>
+                        <li><a href="products.html#moonlight">Moonlight Series</a></li>
+                        <li><a href="#">Pine Series</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Guidance</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="about.html">Craftsmanship</a></li>
+                        <li><a href="contact.html">Instrument Care</a></li>
+                        <li><a href="contact.html">Inquiries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Visit Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Kyoto Studio, Japan</li>
+                        <li><i class="fas fa-clock"></i> By Appointment Only</li>
+                        <li><i class="fas fa-envelope"></i> harmony@lunastrings.com</li>
+                    </ul>
+                    <div class="footer-note">
+                        <p>Each instrument requires 4-6 weeks for crafting.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-divider">
+                    <div class="footer-line"></div>
+                </div>
+                <p class="copyright">&copy; 2023 月の弦 - Luna Strings. All creations reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <span class="divider">|</span>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2 class="modal-title">Inquiry Sent Successfully</h2>
+                <p class="modal-message">Thank you for contacting Luna Strings. Our master artisans will review your inquiry and respond within 48 hours.</p>
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Response within 48 hours</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Confirmation sent to your email</span>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="closeModalBtn">
+                        <i class="fas fa-check"></i>
+                        <span>Return to Contact</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/contact.js"></script>
+</body>
+</html>

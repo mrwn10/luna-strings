@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Luna Strings handcrafted Japanese ukuleles - Sakura, Bamboo, and Moonlight series with traditional craftsmanship.">
+    <link rel="stylesheet" href="../css/products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/logo.png" type="image/x-icon">
+    <title>Luna Strings | Premium Ukulele Collection</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="kanji">月の弦</span>
+                    <span class="logo-subtext">Luna Strings</span>
+                </div>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <div class="mobile-menu-header">
+                    <div class="mobile-logo">
+                        <span class="kanji">月の弦</span>
+                    </div>
+                    <button class="menu-close" id="menuClose" aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="nav-link-container">
+                    <a href="../index.html" class="nav-link">
+                        <span>Home</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                    <a href="products.html" class="nav-link active">
+                        <span>Products</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                    <a href="about.html" class="nav-link">
+                        <span>About</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                    <a href="contact.html" class="nav-link">
+                        <span>Contact</span>
+                        <div class="nav-link-separator"></div>
+                    </a>
+                </div>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+            
+            <div class="menu-overlay" id="menuOverlay"></div>
+        </div>
+    </nav>
+
+    <!-- Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Crafted Harmony</h1>
+                    <div class="japanese-subtitle">
+                        <span class="kanji">匠の調べ</span>
+                        <span class="translation">Master's Melody</span>
+                    </div>
+                    <p class="hero-description">Each Luna Strings ukulele is a testament to traditional Japanese craftsmanship, blending centuries-old techniques with modern musical precision. Discover your perfect instrument.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Unique Series</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4-6</span>
+                            <span class="stat-label">Weeks Crafting</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Handcrafted</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="../img/product1.jpg" alt="Premium Luna Strings Ukulele Collection" class="hero-img">
+                    </div>
+                    <div class="seal-mark">
+                        <span>手作り</span>
+                        <span class="seal-sub">Handmade</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="filter-bar">
+        <div class="container">
+            <div class="filter-content">
+                <div class="filter-header">
+                    <h2 class="filter-title">Find Your Sound</h2>
+                    <p class="filter-subtitle">Filter by series or characteristics</p>
+                </div>
+                
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">
+                        <i class="fas fa-compass"></i>
+                        <span>All Instruments</span>
+                    </button>
+                    <button class="filter-tab" data-filter="sakura">
+                        <i class="fas fa-blossom"></i>
+                        <span>Sakura</span>
+                        <span class="tab-count">2</span>
+                    </button>
+                    <button class="filter-tab" data-filter="bamboo">
+                        <i class="fas fa-seedling"></i>
+                        <span>Bamboo</span>
+                        <span class="tab-count">2</span>
+                    </button>
+                    <button class="filter-tab" data-filter="moonlight">
+                        <i class="fas fa-moon"></i>
+                        <span>Moonlight</span>
+                        <span class="tab-count">1</span>
+                    </button>
+                </div>
+                
+                <div class="filter-info">
+                    <div class="filter-count">
+                        <span id="visibleCount">5</span>
+                        <span class="count-text">instruments available</span>
+                    </div>
+                    <div class="filter-sort">
+                        <select class="sort-select" id="sortSelect">
+                            <option value="featured">Featured First</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <main class="products-grid-section">
+        <div class="container">
+            <div class="products-container" id="productsContainer">
+                <!-- Product 1 - Sakura Soprano -->
+                <article class="product-card" data-category="sakura" data-price="4499" data-rating="4.5" data-featured="true">
+                    <div class="product-image-wrapper">
+                        <img src="../img/product2.jpg" 
+                             alt="Sakura Soprano Ukulele with cherry blossom inlay" 
+                             class="product-image" loading="lazy">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-badges">
+                            <span class="badge badge-featured">Featured</span>
+                            <span class="badge badge-popular">Most Popular</span>
+                        </div>
+                        <div class="quick-view-overlay">
+                            <button class="quick-view-btn" data-product="sakura-soprano">
+                                <i class="fas fa-eye"></i>
+                                Quick View
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content">
+                        <div class="product-category">
+                            <span class="category-icon">
+                                <i class="fas fa-blossom"></i>
+                            </span>
+                            <span class="category-text">Sakura Series • Soprano</span>
+                        </div>
+                        
+                        <h3 class="product-title">Sakura Soprano</h3>
+                        
+                        <div class="product-series">
+                            <span class="kanji-small">桜シリーズ</span>
+                        </div>
+                        
+                        <p class="product-description">Delicate cherry blossom inlay with bright, cheerful tone. Perfect for traditional melodies and beginners.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-ruler-vertical"></i>
+                                <span>21" Soprano</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-tree"></i>
+                                <span>Mahogany</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-palette"></i>
+                                <span>Hand-inlayed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-footer">
+                            <div class="rating-price">
+                                <div class="rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-text">4.5 (48)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="price-amount">₱4,499</span>
+                                    <span class="price-note">+ shipping</span>
+                                </div>
+                            </div>
+                            
+                            <div class="product-actions">
+                                <button class="btn btn-outline view-details-btn" data-product="sakura-soprano">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Details</span>
+                                </button>
+                                <button class="btn btn-primary inquire-btn" data-product="sakura-soprano">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Inquire</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 - Bamboo Concert -->
+                <article class="product-card" data-category="bamboo" data-price="5399" data-rating="5" data-featured="true">
+                    <div class="product-image-wrapper">
+                        <img src="../img/product3.jpg" 
+                             alt="Bamboo Concert Ukulele with sustainable bamboo construction" 
+                             class="product-image" loading="lazy">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-badges">
+                            <span class="badge badge-sustainable">Eco-Friendly</span>
+                        </div>
+                        <div class="quick-view-overlay">
+                            <button class="quick-view-btn" data-product="bamboo-concert">
+                                <i class="fas fa-eye"></i>
+                                Quick View
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content">
+                        <div class="product-category">
+                            <span class="category-icon">
+                                <i class="fas fa-seedling"></i>
+                            </span>
+                            <span class="category-text">Bamboo Series • Concert</span>
+                        </div>
+                        
+                        <h3 class="product-title">Bamboo Concert</h3>
+                        
+                        <div class="product-series">
+                            <span class="kanji-small">竹シリーズ</span>
+                        </div>
+                        
+                        <p class="product-description">Sustainable bamboo construction with warm, resonant tone. Excellent projection and sustain.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-ruler-vertical"></i>
+                                <span>23" Concert</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-leaf"></i>
+                                <span>Sustainable</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-volume-up"></i>
+                                <span>Rich Projection</span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-footer">
+                            <div class="rating-price">
+                                <div class="rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-text">5.0 (32)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="price-amount">₱5,399</span>
+                                    <span class="price-note">+ shipping</span>
+                                </div>
+                            </div>
+                            
+                            <div class="product-actions">
+                                <button class="btn btn-outline view-details-btn" data-product="bamboo-concert">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Details</span>
+                                </button>
+                                <button class="btn btn-primary inquire-btn" data-product="bamboo-concert">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Inquire</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 - Moonlight Tenor -->
+                <article class="product-card" data-category="moonlight" data-price="7999" data-rating="4" data-featured="true">
+                    <div class="product-image-wrapper">
+                        <img src="../img/product4.jpg" 
+                             alt="Moonlight Tenor Ukulele with mother of pearl inlay" 
+                             class="product-image" loading="lazy">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-badges">
+                            <span class="badge badge-new">New Arrival</span>
+                            <span class="badge badge-premium">Premium</span>
+                        </div>
+                        <div class="quick-view-overlay">
+                            <button class="quick-view-btn" data-product="moonlight-tenor">
+                                <i class="fas fa-eye"></i>
+                                Quick View
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content">
+                        <div class="product-category">
+                            <span class="category-icon">
+                                <i class="fas fa-moon"></i>
+                            </span>
+                            <span class="category-text">Moonlight Series • Tenor</span>
+                        </div>
+                        
+                        <h3 class="product-title">Moonlight Tenor</h3>
+                        
+                        <div class="product-series">
+                            <span class="kanji-small">月明かりシリーズ</span>
+                        </div>
+                        
+                        <p class="product-description">Professional-grade tenor with mother of pearl moon phases. Deep resonance and complex tones.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-ruler-vertical"></i>
+                                <span>26" Tenor</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gem"></i>
+                                <span>Mother of Pearl</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-music"></i>
+                                <span>Professional</span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-footer">
+                            <div class="rating-price">
+                                <div class="rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span class="rating-text">4.0 (19)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="price-amount">₱7,999</span>
+                                    <span class="price-note">+ shipping</span>
+                                </div>
+                            </div>
+                            
+                            <div class="product-actions">
+                                <button class="btn btn-outline view-details-btn" data-product="moonlight-tenor">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Details</span>
+                                </button>
+                                <button class="btn btn-primary inquire-btn" data-product="moonlight-tenor">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Inquire</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 - Sakura Concert -->
+                <article class="product-card" data-category="sakura" data-price="5899" data-rating="5" data-featured="false">
+                    <div class="product-image-wrapper">
+                        <img src="../img/product5.jpg" 
+                             alt="Sakura Concert Ukulele with pink blossom details" 
+                             class="product-image" loading="lazy">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-badges">
+                            <span class="badge badge-limited">Limited Edition</span>
+                        </div>
+                        <div class="quick-view-overlay">
+                            <button class="quick-view-btn" data-product="sakura-concert">
+                                <i class="fas fa-eye"></i>
+                                Quick View
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content">
+                        <div class="product-category">
+                            <span class="category-icon">
+                                <i class="fas fa-blossom"></i>
+                            </span>
+                            <span class="category-text">Sakura Series • Concert</span>
+                        </div>
+                        
+                        <h3 class="product-title">Sakura Concert</h3>
+                        
+                        <div class="product-series">
+                            <span class="kanji-small">桜シリーズ</span>
+                        </div>
+                        
+                        <p class="product-description">Hand-painted cherry blossom details on solid spruce top. Balanced tone perfect for vocal accompaniment.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-ruler-vertical"></i>
+                                <span>23" Concert</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-paint-brush"></i>
+                                <span>Hand-painted</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-star"></i>
+                                <span>Limited Edition</span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-footer">
+                            <div class="rating-price">
+                                <div class="rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-text">5.0 (41)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="price-amount">₱5,899</span>
+                                    <span class="price-note">+ shipping</span>
+                                </div>
+                            </div>
+                            
+                            <div class="product-actions">
+                                <button class="btn btn-outline view-details-btn" data-product="sakura-concert">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Details</span>
+                                </button>
+                                <button class="btn btn-primary inquire-btn" data-product="sakura-concert">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Inquire</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5 - Bamboo Tenor -->
+                <article class="product-card" data-category="bamboo" data-price="7299" data-rating="5" data-featured="true">
+                    <div class="product-image-wrapper">
+                        <img src="../img/product6.jpg" 
+                             alt="Bamboo Tenor Ukulele with carbon reinforced construction" 
+                             class="product-image" loading="lazy">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-badges">
+                            <span class="badge badge-bestseller">Best Seller</span>
+                        </div>
+                        <div class="quick-view-overlay">
+                            <button class="quick-view-btn" data-product="bamboo-tenor">
+                                <i class="fas fa-eye"></i>
+                                Quick View
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-content">
+                        <div class="product-category">
+                            <span class="category-icon">
+                                <i class="fas fa-seedling"></i>
+                            </span>
+                            <span class="category-text">Bamboo Series • Tenor</span>
+                        </div>
+                        
+                        <h3 class="product-title">Bamboo Tenor</h3>
+                        
+                        <div class="product-series">
+                            <span class="kanji-small">竹シリーズ</span>
+                        </div>
+                        
+                        <p class="product-description">Carbon-reinforced bamboo construction. Powerful projection with climate-resistant stability.</p>
+                        
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-ruler-vertical"></i>
+                                <span>26" Tenor</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Climate Resistant</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-volume-up"></i>
+                                <span>Stage Ready</span>
+                            </div>
+                        </div>
+                        
+                        <div class="product-footer">
+                            <div class="rating-price">
+                                <div class="rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-text">5.0 (52)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="price-amount">₱7,299</span>
+                                    <span class="price-note">+ shipping</span>
+                                </div>
+                            </div>
+                            
+                            <div class="product-actions">
+                                <button class="btn btn-outline view-details-btn" data-product="bamboo-tenor">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Details</span>
+                                </button>
+                                <button class="btn btn-primary inquire-btn" data-product="bamboo-tenor">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Inquire</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- No Results -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <div class="no-results-content">
+                    <i class="fas fa-search"></i>
+                    <h3>No Instruments Found</h3>
+                    <p>Try adjusting your filters or browse all products</p>
+                    <button class="btn btn-secondary" id="resetFilters">
+                        <i class="fas fa-redo"></i>
+                        Reset Filters
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Collection Info -->
+            <div class="collection-info">
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Crafting Time</h4>
+                    <p>Each instrument requires 4-6 weeks of careful crafting by our master artisans.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h4>Worldwide Shipping</h4>
+                    <p>Free shipping within Japan. International shipping available with insurance.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-undo"></i>
+                    <h4>Craftsmanship Guarantee</h4>
+                    <p>Lifetime guarantee on craftsmanship. 30-day satisfaction guarantee.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content" id="modalContent">
+                <!-- Dynamic content loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <div class="footer-logo-text">
+                            <span class="kanji-footer">月の弦</span>
+                            <span class="footer-logo-sub">Luna Strings</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">Japanese-inspired handcrafted ukuleles, blending tradition with musical excellence.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Collections</h3>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Instruments</a></li>
+                        <li><a href="products.html#sakura">Sakura Series</a></li>
+                        <li><a href="products.html#bamboo">Bamboo Series</a></li>
+                        <li><a href="products.html#moonlight">Moonlight Series</a></li>
+                        <li><a href="#">Pine Series</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Guidance</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="about.html">Craftsmanship</a></li>
+                        <li><a href="contact.html">Instrument Care</a></li>
+                        <li><a href="contact.html">Inquiries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Visit Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Kyoto Studio, Japan</li>
+                        <li><i class="fas fa-clock"></i> By Appointment Only</li>
+                        <li><i class="fas fa-envelope"></i> harmony@lunastrings.com</li>
+                    </ul>
+                    <div class="footer-note">
+                        <p>Each instrument requires 4-6 weeks for crafting.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-divider">
+                    <div class="footer-line"></div>
+                </div>
+                <p class="copyright">&copy; 2023 月の弦 - Luna Strings. All creations reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <span class="divider">|</span>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Wishlist Notification -->
+    <div class="wishlist-notification" id="wishlistNotification">
+        <i class="fas fa-heart"></i>
+        <span>Added to cherished list</span>
+    </div>
+
+    <script src="../js/products.js"></script>
+</body>
+</html>
